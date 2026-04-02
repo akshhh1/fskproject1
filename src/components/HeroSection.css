@@ -1,0 +1,40 @@
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero-content {
+  flex: 1;
+  padding-right: 50px;
+}
+.headline {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.hero-actions {
+  margin: 30px 0;
+  display: flex;
+  gap: 15px;
+}
+.hero-stats {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+.stat-item {
+  text-align: center;
+}
+.stat-item h4 {
+  color: var(--accent-gold);
+  font-size: 2rem;
+  margin: 0;
+}
+.stat-divider {
+  width: 1px;
+  height: 40px;
+  background: var(--border-color);
+}
+.avatar-img {
+  border-radius: 50%;
+  border: 2px solid var(--accent-gold);
+}

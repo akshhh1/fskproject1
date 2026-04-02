@@ -1,0 +1,24 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.btn-hire {
+  background: var(--accent-gold);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 4px;
+}

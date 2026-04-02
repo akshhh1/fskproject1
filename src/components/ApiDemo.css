@@ -1,0 +1,14 @@
+.api-demo button {
+  background: var(--bg-primary);
+  color: var(--accent-gold);
+  border: 1px solid var(--accent-gold);
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.api-results {
+  margin-top: 15px;
+  padding: 10px;
+  background: var(--bg-primary);
+  border-left: 3px solid var(--accent-gold);
+  font-family: monospace;
+}
